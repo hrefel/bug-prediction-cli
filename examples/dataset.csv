@@ -1,0 +1,11 @@
+file,age,commits,lines,recent,devs,label
+src/auth/login.ts,450,87,3200,12,6,1
+src/auth/session.ts,420,45,1800,8,4,1
+src/cart/checkout.ts,380,62,2400,15,5,1
+src/payment/stripe.ts,300,34,1200,3,3,0
+src/api/routes.ts,500,28,900,2,2,0
+src/db/migrations.ts,480,15,600,1,2,0
+src/ui/dashboard.tsx,200,55,4000,18,7,1
+src/ui/sidebar.tsx,350,12,400,0,1,0
+src/utils/logger.ts,510,8,200,0,1,0
+src/config/env.ts,500,5,150,0,1,0
